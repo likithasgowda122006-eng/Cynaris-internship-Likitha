@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>     <meta charset="UTF-8">     <meta name="viewport" content="width=device-width, initial-scale=1.0">     <meta name="description" content="Learn CSS Flexbox and Grid with practical examples, responsive layouts and interactive demonstrations.">     <meta name="author" content="CSS Learning Hub">
+
+<title>CSS Layout Studio | Flexbox & Grid</title>
+
+<link rel="stylesheet" href="styles.css">
+<script src="script.js" defer></script>
+
+</head>
+
+<body>
+
+<!-- Navigation -->
+<header class="site-header">
+    <nav class="navbar container" aria-label="Main navigation">
+
+        <a href="#home" class="logo">
+            <span class="logo-icon">✦</span>
+            Layout<span>Studio</span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle"
+            aria-label="Toggle navigation" aria-expanded="false">
+            ☰
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#flexbox">Flexbox</a></li>
+            <li><a href="#grid">CSS Grid</a></li>
+            <li><a href="#comparison">Comparison</a></li>
+            <li><a href="#practice">Practice</a></li>
+        </ul>
+
+        <a href="#practice" class="nav-button">Start Learning ↗</a>
+
+    </nav>
+</header>
+
+<main>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container hero-content">
+
+            <div class="hero-text">
+                <span class="eyebrow">WEEK 1 · DAY 2 · CSS FUNDAMENTALS</span>
+
+                <h1>
+                    Design Better.<br>
+                    Build <span>Smarter Layouts.</span>
+                </h1>
+
+                <p>
+                    Explore the power of CSS Flexbox and Grid.
+                    Learn to create beautiful, responsive and
+                    modern websites with practical examples.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#flexbox" class="primary-button">Explore Flexbox →</a>
+                    <a href="#grid" class="secondary-button">Discover Grid</a>
+                </div>
+
+                <div class="hero-stats">
+                    <div>
+                        <strong>02</strong>
+                        <span>Layout Systems</span>
+                    </div>
+                    <div>
+                        <strong>100%</strong>
+                        <span>Responsive Focus</span>
+                    </div>
+                    <div>
+                        <strong>∞</strong>
+                        <span>Creative Possibilities</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="floating-label label-one">CSS Flexbox</div>
+                <div class="floating-label label-two">CSS Grid</div>
+
+                <div class="layout-window">
+                    <div class="window-header">
+                        <div class="window-dots">
+                            <span></span><span></span><span></span>
+                        </div>
+                        <span>modern-layout.css</span>
+                    </div>
+
+                    <div class="layout-preview">
+                        <div class="preview-top"></div>
+                        <div class="preview-content">
+                            <div class="preview-side"></div>
+                            <div class="preview-main">
+                                <div></div>
+                                <div></div>
+                                <div></div>
+                                <div></div>
+                            </div>
+                        </div>
+                        <div class="preview-bottom"></div>
+                    </div>
+
+                    <div class="code-snippet">
+                        <span>.container {</span>
+                        <p>display: grid;</p>
+                        <p>grid-template-columns:</p>
+                        <p>repeat(3, 1fr);</p>
+                        <span>}</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Introduction -->
+    <section class="introduction section-padding">
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="eyebrow">WELCOME TO CSS LAYOUTS</span>
+                <h2>Two Powerful Ways to Build Layouts</h2>
+                <p>
+                    Modern websites need layouts that look great
+                    on every screen. Flexbox and Grid make that possible.
+                </p>
+            </div>
+
+            <div class="intro-cards">
+
+                <article class="intro-card">
+                    <div class="card-icon">↔</div>
+                    <h3>One-Dimensional Layout</h3>
+                    <p>
+                        Flexbox arranges elements in a row or column.
+                        It is ideal for navigation bars, menus and
+                        aligned components.
+                    </p>
+                    <a href="#flexbox">Explore Flexbox →</a>
+                </article>
+
+                <article class="intro-card">
+                    <div class="card-icon">▦</div>
+                    <h3>Two-Dimensional Layout</h3>
+                    <p>
+                        CSS Grid organizes content into rows and
+                        columns. It is perfect for dashboards,
+                        galleries and card layouts.
+                    </p>
+                    <a href="#grid">Explore CSS Grid →</a>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Flexbox Section -->
+    <section class="flexbox-section section-padding" id="flexbox">
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="eyebrow">01 · FLEXIBLE LAYOUTS</span>
+                <h2>Master CSS Flexbox</h2>
+                <p>
+                    Arrange, align and distribute elements
+                    effortlessly using Flexbox.
+                </p>
+            </div>
+
+            <div class="concept-layout">
+
+                <article class="concept-description">
+                    <span class="concept-number">01</span>
+                    <h3>What is Flexbox?</h3>
+
+                    <p>
+                        CSS Flexbox is a one-dimensional layout
+                        system that helps arrange elements along
+                        a horizontal or vertical axis.
+                    </p>
+
+                    <h4>Important Properties</h4>
+
+                    <ul class="property-list">
+                        <li><code>display: flex;</code> — activates Flexbox.</li>
+                        <li><code>flex-direction</code> — controls the direction.</li>
+                        <li><code>justify-content</code> — aligns items on the main axis.</li>
+                        <li><code>align-items</code> — aligns items on the cross axis.</li>
+                        <li><code>flex-wrap</code> — controls wrapping.</li>
+                        <li><code>gap</code> — adds space between items.</li>
+                    </ul>
+                </article>
+
+                <div class="demo-panel">
+                    <div class="demo-heading">
+                        <h3>Flexbox Demonstration</h3>
+                        <span>LIVE EXAMPLE</span>
+                    </div>
+
+                    <div class="flex-demo">
+                        <div>01</div>
+                        <div>02</div>
+                        <div>03</div>
+                    </div>
+
+                    <div class="demo-code">
+                        <code>
+                            display: flex;<br>
+                            justify-content: space-around;<br>
+                            align-items: center;<br>
+                            gap: 15px;
+                        </code>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Grid Section -->
+    <section class="grid-section section-padding" id="grid">
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="eyebrow">02 · STRUCTURED LAYOUTS</span>
+                <h2>Discover CSS Grid</h2>
+                <p>
+                    Build organized and responsive layouts
+                    using rows, columns and flexible units.
+                </p>
+            </div>
+
+            <div class="grid-information">
+
+                <div class="grid-description">
+                    <div class="grid-icon">▦</div>
+                    <h3>What is CSS Grid?</h3>
+
+                    <p>
+                        CSS Grid is a two-dimensional layout system.
+                        It allows developers to arrange content
+                        using both rows and columns.
+                    </p>
+
+                    <h4>Important Properties</h4>
+
+                    <ul class="property-list">
+                        <li><code>display: grid;</code> — activates Grid.</li>
+                        <li><code>grid-template-columns</code> — defines columns.</li>
+                        <li><code>grid-template-rows</code> — defines rows.</li>
+                        <li><code>gap</code> — creates spacing.</li>
+                        <li><code>fr</code> — distributes available space.</li>
+                        <li><code>grid-column</code> — controls column placement.</li>
+                    </ul>
+                </div>
+
+                <div class="grid-demo-area">
+                    <div class="demo-heading">
+                        <h3>Three-Column Grid</h3>
+                        <span>CSS GRID</span>
+                    </div>
+
+                    <div class="learning-grid">
+
+                        <article class="learning-card">
+                            <span>01</span>
+                            <h3>HTML</h3>
+                            <p>Structure your website.</p>
+                        </article>
+
+                        <article class="learning-card">
+                            <span>02</span>
+                            <h3>CSS</h3>
+                            <p>Style your website.</p>
+                        </article>
+
+                        <article class="learning-card">
+                            <span>03</span>
+                            <h3>JavaScript</h3>
+                            <p>Add interactivity.</p>
+                        </article>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Comparison -->
+    <section class="comparison-section section-padding" id="comparison">
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="eyebrow">03 · UNDERSTAND THE DIFFERENCE</span>
+                <h2>Flexbox vs CSS Grid</h2>
+                <p>
+                    Both systems are powerful. Choose the one
+                    that best fits your layout requirements.
+                </p>
+            </div>
+
+            <div class="comparison-table-wrapper">
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th>Feature</th>
+                            <th>Flexbox</th>
+                            <th>CSS Grid</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>Layout Type</td>
+                            <td>One-dimensional</td>
+                            <td>Two-dimensional</td>
+                        </tr>
+                        <tr>
+                            <td>Direction</td>
+                            <td>Row or Column</td>
+                            <td>Rows and Columns</td>
+                        </tr>
+                        <tr>
+                            <td>Best For</td>
+                            <td>Navigation and alignment</td>
+                            <td>Complex page layouts</td>
+                        </tr>
+                        <tr>
+                            <td>Space Control</td>
+                            <td>Main and cross axis</td>
+                            <td>Rows and columns</td>
+                        </tr>
+                        <tr>
+                            <td>Example</td>
+                            <td>Navigation bar</td>
+                            <td>Card gallery</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Responsive Cards -->
+    <section class="responsive-section section-padding" id="practice">
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="eyebrow">04 · PRACTICAL LEARNING</span>
+                <h2>Explore What You Can Build</h2>
+                <p>
+                    Apply Flexbox and Grid to real-world
+                    user interface components.
+                </p>
+            </div>
+
+            <div class="project-grid">
+
+                <article class="project-card">
+                    <div class="project-icon">🧭</div>
+                    <span>PROJECT 01</span>
+                    <h3>Responsive Navigation</h3>
+                    <p>
+                        Create a navigation bar that adapts
+                        to different screen sizes using Flexbox.
+                    </p>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-icon">▦</div>
+                    <span>PROJECT 02</span>
+                    <h3>Three-Column Gallery</h3>
+                    <p>
+                        Organize attractive cards into a
+                        responsive CSS Grid layout.
+                    </p>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-icon">✨</div>
+                    <span>PROJECT 03</span>
+                    <h3>Interactive Components</h3>
+                    <p>
+                        Add hover effects, transitions and
+                        smooth visual interactions.
+                    </p>
+                </article>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="final-section">
+        <div class="container final-content">
+            <span class="eyebrow">YOUR NEXT STEP STARTS HERE</span>
+            <h2>Think Creatively. Build Responsively.</h2>
+            <p>
+                Great layouts begin with understanding
+                the right tools. Keep experimenting!
+            </p>
+            <a href="#home" class="primary-button">Back to Top ↑</a>
+        </div>
+    </section>
+
+</main>
+
+<!-- Footer -->
+<footer class="site-footer">
+    <div class="container footer-content">
+
+        <a href="#home" class="logo">
+            <span class="logo-icon">✦</span>
+            Layout<span>Studio</span>
+        </a>
+
+        <p>Learn · Create · Build · Grow</p>
+
+        <p class="copyright">
+            © <span id="year"></span> CSS Layout Studio.
+            Created for Week 1 – Day 2.
+        </p>
+
+    </div>
+</footer>
+
+</body> </html>
