@@ -1,0 +1,5 @@
+﻿Git Merge Conflict Practice
+
+This conflict has been successfully resolved.
+
+Branch 1 and Branch 2 changes have been reviewed and merged.
